@@ -21,13 +21,15 @@ AI-MedLab is an AI-driven medical laboratory management system designed to strea
 
 ## Project Structure
 
+```
 AI-MedLab/
 │
-├── backend/       # Node.js/Express server, API routes, MongoDB connection
-├── frontend/      # React.js frontend with Redux
-├── AI-Models/     # Python scripts for AI/ML analysis
-├── readme.md      # Project documentation
-├── .gitignore     
+├── backend/      # Node.js/Express server, API routes, MongoDB connection
+├── frontend/     # React.js frontend with Redux
+├── AI-Models/    # Python scripts for AI/ML analysis
+├── readme.md     # Project documentation
+├── .gitignore    # Git ignore file
+```
 
 ## Setup Instructions
 
@@ -120,4 +122,4 @@ Make sure Python 3.x is installed.
 
 - Ensure MongoDB is running (local or Atlas)
 - Activate Python environment to run AI/ML scripts
-- Backend and frontend servers
+- Backend and frontend servers must run simultaneously
