@@ -1,121 +1,123 @@
-# AI-based Medical Laboratory
+# AI-MedLab – AI-Powered Medical Laboratory System
 
-## Project Overview
+## Description
 
-The AI-based Medical Laboratory project aims to revolutionize laboratory medicine through the use of artificial intelligence (AI) and machine learning (ML). By enhancing the precision and speed of laboratory processes, the project seeks to reduce human errors, cut costs, and ultimately improve patient outcomes and satisfaction.
+AI-MedLab is an AI-driven medical laboratory management system designed to streamline lab operations. It offers role-based dashboards for patients, doctors, and lab technicians, facilitating efficient management of medical tests, reports, and analytics. Built using the MERN stack (MongoDB, Express.js, React, Node.js) and Python (scikit-learn, TensorFlow) for AI/ML-based medical data analysis, it provides a secure, interactive, and intelligent platform for healthcare automation.
 
-### Features
+## Features
 
-- **Customer Module**: Allows patients to submit samples and receive results.
-- **Doctor Module**: Provides doctors with tools to analyze lab results and make informed decisions.
-- **Lab Assistant Module**: Assists lab technicians with managing samples and running analyses using AI/ML tools.
+- **Role-Based Dashboards**: Separate interfaces for patients, doctors, and lab technicians
+- **AI/ML Integration**: Automated prediction and report generation from medical data
+- **Secure Data Storage**: Patient data stored in MongoDB with robust backend APIs
+- **Interactive Frontend**: Built with React.js, providing a responsive and user-friendly UI
 
-### Pros and Cons
+## Technologies Used
 
-#### Pros
-
-- Enhances precision and speed of laboratory medicine.
-- Reduces human errors and operational costs.
-- Improves patient outcomes and satisfaction.
-
-#### Cons
-
-- Challenges with data quality and availability.
-- Requires significant computing power.
-- Issues of trust, acceptance, and the need for education.
-
-### Technologies Used
-
-- **Frontend**: React, Redux, HTML, CSS, JavaScript
-- **Backend**: Node.js, Express, MongoDB
-- **AI/ML Tools**: Python, R, TensorFlow, PyTorch, scikit-learn, pandas, NumPy, matplotlib, seaborn
+- **Frontend**: React.js, Redux, HTML5, CSS3, JavaScript
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB
+- **AI/ML**: Python, scikit-learn, TensorFlow
+- **Tools**: Git/GitHub, VS Code, Postman, npm
 
 ## Project Structure
 
-The project is structured into two main directories:
+AI-MedLab/
+│
+├── backend/       # Node.js/Express server, API routes, MongoDB connection
+├── frontend/      # React.js frontend with Redux
+├── AI-Models/     # Python scripts for AI/ML analysis
+├── readme.md      # Project documentation
+├── .gitignore     
 
-- `frontend`: Contains the frontend code built with React.
-- `backend`: Contains the backend code built with Node.js and Express.
+## Setup Instructions
 
-## Installation
-
-### Prerequisites
-
-- Node.js and npm installed on your machine.
-- MongoDB installed and running.
-
-### Steps
-
-1. **Clone the repository**
+### 1. Clone the Repository
 
 ```bash
-   git clone https://github.com/your-username/ai-medical-lab.git
-   cd ai-medical-lab
+git clone https://github.com/Yashwanth1378/AI-MedLab.git
+cd AI-MedLab
 ```
 
-2. **Install dependencies for backend**
+### 2. Backend Setup
 
 ```bash
-   cd backend
-   npm install
+cd backend
+npm install
 ```
 
-3. **Install dependencies for frontend**
-
-```bash
-   cd ../frontend
-   npm install
-```
-
-4. **Set up environment variables**
-
-   - Create a `.env` file in the `backend` directory and add the following:
+Create a `.env` file:
 
 ```text
-   MONGO_URI=your_mongodb_uri
-   PORT=5000
+MONGO_URI=<Your MongoDB URI>
+PORT=5000
 ```
 
-5. **Run the backend server**
+Run the backend server:
 
 ```bash
-   cd ../backend
-   npm start or nodemon
+npm start
 ```
 
-6. **Run the frontend server**
+### 3. Frontend Setup
 
 ```bash
-   cd ../frontend
-   npm start
+cd ../frontend
+npm install
+npm start
 ```
 
-## Usage
+Opens in browser at `http://localhost:<port>` (for example).
 
-- Access the application at `http://localhost:5173`.
-- Use the frontend interface to interact with the different modules (Customer, Doctor, Lab Assistant).
+### 4. Python Dependencies (for AI/ML modules)
 
-## Contributors
+```bash
+pip install -r requirements.txt
+```
 
-- **[Abdul Wahab](https://github.com/abdul-wahab619)** - Full Stack Developer
-- **[Nafeesa Shehzadi](https://github.com/nafeesa-shehzadi)** - Frontend Developer
+Make sure Python 3.x is installed.
 
-## Collaboration
+## API Endpoints
 
-We welcome contributions from everyone! If you are interested in contributing to this project, please follow these steps:
+### Authentication
 
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature-branch`).
-3. Make your changes.
-4. Commit your changes (`git commit -m 'Add new feature'`).
-5. Push to the branch (`git push origin feature-branch`).
-6. Create a Pull Request.
+| Method | Endpoint             | Description           |
+|--------|----------------------|----------------------|
+| POST   | /api/auth/register   | Register a new user  |
+| POST   | /api/auth/login      | Login a user         |
 
-For major changes, please open an issue first to discuss what you would like to change.
+### Patients
 
-Feel free to reach out to us with any questions or suggestions. Let's collaborate to extend the exposure and impact of this project!
+| Method | Endpoint             | Description           |
+|--------|----------------------|----------------------|
+| GET    | /api/patients        | List all patients    |
+| POST   | /api/patients        | Add a new patient    |
+| GET    | /api/patients/:id    | Get patient details  |
 
+### Doctors
 
-## License
+| Method | Endpoint             | Description           |
+|--------|----------------------|----------------------|
+| GET    | /api/doctors         | List all doctors     |
+| POST   | /api/doctors         | Add a new doctor     |
+| GET    | /api/doctors/:id     | Get doctor details   |
 
-This project is licensed under the [MIT License](https://github.com/abdul-wahab619/AI-MedLab/blob/main/LICENSE).
+### Lab Technicians
+
+| Method | Endpoint             | Description                 |
+|--------|----------------------|-----------------------------|
+| GET    | /api/labtechs        | List all lab technicians    |
+| POST   | /api/labtechs        | Add a new lab technician    |
+| GET    | /api/labtechs/:id    | Get lab technician details  |
+
+## How to Use
+
+- Run backend and frontend as described above
+- Register as a patient, doctor, or lab technician
+- Explore dashboards and submit sample test data
+- AI module will generate predictions and reports automatically
+
+## Notes
+
+- Ensure MongoDB is running (local or Atlas)
+- Activate Python environment to run AI/ML scripts
+- Backend and frontend servers
